@@ -1,9 +1,7 @@
-# Udacity-AWS--Machine-Learning-Fundamentals--Project-Build-a-ML-Workflow-On-Amazon-SageMaker
+# Udacity AWS AI ML Scholarship Program <br> AWS Machine Learning Fundamentals Nanodegree
+# Project: Build a ML Workflow For Scones Unlimited On Amazon SageMaker
+
 End-to-end ML workflow on Amazon SageMaker for Scones Unlimited, using AWS Lambda, Step Functions, notebooks, and execution captures for the Udacity / AWS AI &amp; ML Scholarship.
-
-# Build a ML Workflow For Scones Unlimited On Amazon SageMaker
-
-A project submission for the **Udacity / AWS AI & ML Scholarship Program — AWS Machine Learning Fundamentals Nanodegree**, focused on building, orchestrating, and verifying a machine learning workflow on Amazon SageMaker for Scones Unlimited.
 
 ## Project Structure
 
